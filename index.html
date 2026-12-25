@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>أثَر | عالم اللغة العربية</title>
+  <meta name="description" content="أثَر: منصة تفاعلية بمناسبة اليوم العالمي للغة العربية — حكايات وحروف وخطوط وألعاب وجدار رسائل مشترك «بصمة حرف».">
+  <meta name="theme-color" content="#0a1530">
+  <meta property="og:title" content="أثَر | عالم اللغة العربية">
+  <meta property="og:description" content="كل حرف حكاية، وكل كلمة أثر.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_AR">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/fonts.css">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="preload" href="/fonts/tajawal-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/reem-kufi-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+
+<!-- ============ مكتبة الأيقونات ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+    <symbol id="i-feather" viewBox="0 0 24 24"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/><path d="M16 8 2 22"/><path d="M17.5 15H9"/></symbol>
+    <symbol id="i-scroll" viewBox="0 0 24 24"><path d="M8 21h12a2 2 0 0 0 2-2v-2H10v2a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v3h4"/><path d="M19 17V5a2 2 0 0 0-2-2H4"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-gamepad" viewBox="0 0 24 24"><path d="M6 12h4M8 10v4"/><path d="M15 13h.01M18 11h.01"/><rect x="2" y="6" width="20" height="12" rx="4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="m18 14 4 4-4 4"/><path d="m18 2 4 4-4 4"/><path d="M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22"/><path d="M2 6h1.972a4 4 0 0 1 3.6 2.2"/><path d="M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 17v5"/><path d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-hourglass" viewBox="0 0 24 24"><path d="M5 22h14"/><path d="M5 2h14"/><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"/><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></symbol>
+    <!-- نجمة ثمانية (خاتم سليمان) للزخرفة -->
+    <symbol id="i-khatam" viewBox="0 0 40 40"><rect x="8" y="8" width="24" height="24"/><rect x="8" y="8" width="24" height="24" transform="rotate(45 20 20)"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+<!-- ============ شريط التنقل ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="#home" aria-label="أثَر — الصفحة الرئيسية">
+      <span class="brand__mark" aria-hidden="true">أ</span>
+      <span class="brand__text"><b>أَثَر</b><small>عالم اللغة العربية</small></span>
+    </a>
+    <nav class="nav__links" id="navLinks" aria-label="أقسام الموقع">
+      <a href="#journey">الرحلة</a>
+      <a href="#culture">حكايات العربية</a>
+      <a href="#games">تحدّى لغتك</a>
+      <a href="#wall">بصمة حرف</a>
+      <a href="#quotes">من ذاكرة العربية</a>
+      <a href="#word">كلمة تستحق الاكتشاف</a>
+      <a href="#contribute">شارك</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="القائمة" aria-expanded="false" aria-controls="navLinks"><svg class="ico"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ ١) افتتاحية المعرض ============ -->
+<section class="hero" id="home">
+  <div class="hero__bg" aria-hidden="true">
+    <div class="hero__glow"></div>
+    <div class="hero__stars" id="heroLetters"></div>
+  </div>
+
+  <div class="hero__inner">
+    <div class="hero__text">
+      <p class="eyebrow"><svg class="ico"><use href="#i-calendar"/></svg> بمناسبة اليوم العالمي للغة العربية · ١٨ ديسمبر</p>
+      <h1 class="hero__title">العربية.. <span>لغة تتجاوز حدود الكلمات</span></h1>
+      <p class="hero__lead">هي الحبر الذي كُتبت به أولى قصائد الصحراء، والنور الذي سرى في قاعات بيوت الحكمة، والجسر الذي عبرت عليه العلوم إلى العالم. في كل حرفٍ منها ذاكرة، وفي كل كلمةٍ أثرٌ يبقى بعد أن يمضي صاحبه.</p>
+      <p class="hero__by"><svg class="ico"><use href="#i-pen"/></svg> إعداد الطالب: <b>هادي علي هادي علي</b> <span class="dot">•</span> الصف الثاني المتوسط — الشعبة ٣</p>
+      <div class="hero__cta">
+        <a class="btn btn--gold btn--lg" href="#journey" id="startBtn"><svg class="ico"><use href="#i-arrow"/></svg> ابدأ رحلتك</a>
+        <a class="btn btn--ghost btn--lg" href="#wall"><svg class="ico"><use href="#i-feather"/></svg> اترك بصمتك</a>
+      </div>
+      <div class="hero__counter" id="heroCounter" hidden>
+        <svg class="ico"><use href="#i-message"/></svg>
+        <span><b id="counterNum">0</b> بصمة تركها الزوّار على جدار «بصمة حرف»</span>
+      </div>
+    </div>
+
+    <div class="hero__art" aria-hidden="true">
+      <div class="mihrab">
+        <div class="mihrab__frame"></div>
+        <div class="ring" id="ring"></div>
+        <div class="ring ring--inner"></div>
+        <div class="mihrab__core">
+          <span class="mihrab__ink">أثر</span>
+          <span class="mihrab__sub">كل حرف حكاية</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero__slogan">«كل حرف حكاية، وكل كلمة أثر»</div>
+  <a class="scroll-cue" href="#journey" aria-label="انزل للأسفل"><svg class="ico"><use href="#i-chevron"/></svg></a>
+</section>
+
+<!-- ============ ٢) بوابات الأقسام ============ -->
+<section class="journey" id="journey">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-head__icon"><svg class="ico"><use href="#i-scroll"/></svg></span>
+      <h2>اختر وجهتك في رحلة الحروف</h2>
+      <p>سبع بوابات تأخذك إلى عالمٍ مختلف في كل مرة. ابدأ من حيث يناديك فضولك.</p>
+    </header>
+    <div class="gates">
+      <a class="gate" href="#culture"><span class="gate__no">١</span><svg class="ico"><use href="#i-book"/></svg><b>حكايات العربية</b><small>١٠ فصول عن التاريخ والحروف والخط والعلوم</small></a>
+      <a class="gate gate--emerald" href="#games"><span class="gate__no">٢</span><svg class="ico"><use href="#i-trophy"/></svg><b>تحدّى لغتك</b><small>٦ ألعاب بنقاط ومستويات</small></a>
+      <a class="gate gate--gold" href="#wall"><span class="gate__no">٣</span><svg class="ico"><use href="#i-feather"/></svg><b>بصمة حرف</b><small>جدار رسائل يشاركك فيه الجميع</small></a>
+      <a class="gate" href="#quotes"><span class="gate__no">٤</span><svg class="ico"><use href="#i-quote"/></svg><b>من ذاكرة العربية</b><small>اقتباسات عن اللغة والعلم والقراءة</small></a>
+      <a class="gate gate--emerald" href="#word"><span class="gate__no">٥</span><svg class="ico"><use href="#i-bulb"/></svg><b>كلمة تستحق الاكتشاف</b><small>كلمة جديدة بمعناها ومرادفها وضدها</small></a>
+      <a class="gate gate--gold" href="#contribute"><span class="gate__no">٦</span><svg class="ico"><use href="#i-users"/></svg><b>شارك في صناعة المحتوى</b><small>اقترح كلمة أو سؤالًا أو فكرة</small></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ٣) حكايات العربية (١٠ فصول بتصاميم متنوعة) ============ -->
+<section class="culture" id="culture">
+  <div class="wrap">
+    <header class="sec-head sec-head--light">
+      <span class="sec-head__icon"><svg class="ico"><use href="#i-book"/></svg></span>
+      <h2>حكايات العربية</h2>
+      <p>عشرة فصول، لكل فصل نكهته. اقرأ بترتيبها أو اقفز إلى ما تحب.</p>
+    </header>
+    <nav class="chapters-nav" id="chaptersNav" aria-label="فصول حكايات العربية">
+      <a href="#ch1"><i>١</i> حكاية اللغة</a>
+      <a href="#ch2"><i>٢</i> لماذا نحتفل؟</a>
+      <a href="#ch3"><i>٣</i> لغة القرآن</a>
+      <a href="#ch4"><i>٤</i> أسرار الجمال</a>
+      <a href="#ch5"><i>٥</i> رحلة الحروف</a>
+      <a href="#ch6"><i>٦</i> فنون الخط</a>
+      <a href="#ch7"><i>٧</i> العلوم والحضارة</a>
+      <a href="#ch8"><i>٨</i> علماء وأدباء</a>
+      <a href="#ch9"><i>٩</i> كلمات عصيّة</a>
+      <a href="#ch10"><i>١٠</i> عصرنا الرقمي</a>
+    </nav>
+
+    <!-- فصل ١: خط زمني -->
+    <article class="chapter chapter--timeline reveal" id="ch1">
+      <header class="chapter__head"><span class="chapter__no">١</span><svg class="ico"><use href="#i-hourglass"/></svg><h3>حكاية اللغة العربية وتاريخها</h3></header>
+      <p class="chapter__intro">العربية إحدى اللغات السامية التي تنتمي إليها العبرية والآرامية والسريانية، وهي من أقدم اللغات الحية التي ما زالت تُتداول إلى اليوم. رحلتها طويلة، وهذه أبرز محطاتها:</p>
+      <ol class="timeline">
+        <li><span class="timeline__dot"></span><h4>قبل الإسلام</h4><p>ازدهر الشعر في الجزيرة العربية، وكانت أسواق عكاظ والمَجَنّة وذي المجاز منابر يتنافس فيها الشعراء، وعُرفت «المعلّقات» بوصفها أرقى ما نُظم. ومن أقدم النقوش العربية المعروفة «نقش النَّمارة» سنة ٣٢٨م.</p></li>
+        <li><span class="timeline__dot"></span><h4>القرن الأول الهجري</h4><p>نزل القرآن الكريم بلسان عربي مبين، فصارت العربية لغة الدين والدولة. ومع اتساع الرقعة دخل الناس في الإسلام من أمم شتى، فوُضعت علامات الضبط لتحفظ النطق: نُسب إلى أبي الأسود الدؤلي ضبط الحركات، ثم أُضيفت نقاط الإعجام للتفريق بين الحروف المتشابهة.</p></li>
+        <li><span class="timeline__dot"></span><h4>القرنان الثاني والثالث</h4><p>تأسست علوم اللغة: ألّف الخليل بن أحمد أول معجم «العين» وعلم العَروض، وكتب سيبويه «الكتاب» في النحو، وجمع اللغويون الألفاظ من البادية.</p></li>
+        <li><span class="timeline__dot"></span><h4>العصر العباسي</h4><p>في بغداد ازدهرت الترجمة وبيت الحكمة، وصارت العربية لغة الطب والفلك والرياضيات والفلسفة، فاتسعت مفرداتها لتستوعب علوم العالم.</p></li>
+        <li><span class="timeline__dot"></span><h4>الأندلس</h4><p>أنتج الأندلسيون فنًّا شعريًا جديدًا هو «الموشّحات»، وبنوا المكتبات والمدارس، وانتقلت كلمات عربية كثيرة إلى الإسبانية وغيرها.</p></li>
+        <li><span class="timeline__dot"></span><h4>العصر الحديث</h4><p>مع الطباعة والصحافة والنهضة ظهرت المجامع اللغوية (دمشق ١٩١٩، القاهرة ١٩٣٢) للحفاظ على الفصحى وتوليد المصطلحات. وفي ١٩٧٣ اعتُمدت العربية لغة رسمية ولغة عمل في الأمم المتحدة.</p></li>
+      </ol>
+    </article>
+
+    <!-- فصل ٢: بطاقة تاريخ كبيرة -->
+    <article class="chapter chapter--date reveal" id="ch2">
+      <header class="chapter__head"><span class="chapter__no">٢</span><svg class="ico"><use href="#i-calendar"/></svg><h3>لماذا نحتفل باليوم العالمي للغة العربية؟</h3></header>
+      <div class="datecard">
+        <div class="datecard__badge"><b>١٨</b><span>ديسمبر</span></div>
+        <div class="datecard__text">
+          <p>في الثامن عشر من ديسمبر عام ١٩٧٣ قررت الجمعية العامة للأمم المتحدة إدراج العربية لغةً رسمية ولغة عمل ضمن لغاتها. وفي عام ٢٠١٢ قرر المجلس التنفيذي لمنظمة اليونسكو أن يكون هذا التاريخ يومًا عالميًا للغة العربية.</p>
+          <p>الغاية من هذا اليوم أن نحتفي بالتنوع اللغوي والثقافي في العالم، وأن نذكّر بدور العربية في نقل المعرفة وبناء الحضارة، وأن نشجّع أبناءها على الاعتزاز بها واستعمالها بإتقان.</p>
+        </div>
+      </div>
+      <ul class="stats">
+        <li><b data-count="28">٢٨</b><span>حرفًا في الهجاء</span></li>
+        <li><b data-count="400">+٤٠٠</b><span>مليون يتحدثون بها</span></li>
+        <li><b data-count="6">٦</b><span>لغات رسمية في الأمم المتحدة، والعربية إحداها</span></li>
+        <li><b data-count="20">+٢٠</b><span>دولة تعتمدها لغة رسمية</span></li>
+      </ul>
+      <p class="note">الأمم المتحدة لها ست لغات رسمية: العربية والصينية والإنجليزية والفرنسية والروسية والإسبانية.</p>
+    </article>
+
+    <!-- فصل ٣: آية في إطار -->
+    <article class="chapter chapter--quran reveal" id="ch3">
+      <header class="chapter__head"><span class="chapter__no">٣</span><svg class="ico"><use href="#i-moon"/></svg><h3>العربية لغة القرآن الكريم</h3></header>
+      <figure class="verse">
+        <div class="verse__frame">
+          <p class="verse__text">إِنَّا أَنزَلْنَاهُ قُرْآنًا عَرَبِيًّا لَّعَلَّكُمْ تَعْقِلُونَ</p>
+          <figcaption>سورة يوسف · الآية ٢</figcaption>
+        </div>
+      </figure>
+      <div class="cols">
+        <p>اختار الله تعالى العربية لتكون لغة كتابه الخالد، فارتبطت بها مكانة خاصة في قلوب المسلمين في كل بقاع الأرض. يقرأ بها ملايين الناس القرآن في صلواتهم وهم يتكلمون لغات مختلفة، فصارت العربية خيطًا يجمع بين الشعوب.</p>
+        <p>ولأن العناية بفهم القرآن كانت أول الدوافع، نشأت علوم العربية كلها لخدمته: النحو لضبط الإعراب، والصرف لفهم بنية الكلمة، والبلاغة لتذوق الجمال، والمعاجم لتفسير الألفاظ، والقراءات والتجويد لحفظ النطق. وألّف عبد القاهر الجرجاني كتابه «دلائل الإعجاز» ليكشف أسرار النظم في الكلام.</p>
+        <p>وكان أول ما نزل من الوحي كلمة «اقرأ»؛ كأن أول رسالة للأمة أن تقرأ وتتعلم. ومن هنا ارتبطت العربية بالعلم والقراءة منذ يومها الأول.</p>
+      </div>
+      <aside class="callout"><svg class="ico"><use href="#i-bulb"/></svg><div><b>تأمّل:</b> سورة العصر ثلاث آيات فقط، ومع ذلك تلخّص طريق النجاح: الإيمان، والعمل الصالح، والتواصي بالحق والصبر. هذا مثال على قدرة العربية على الإيجاز الجامع.</div></aside>
+    </article>
+
+    <!-- فصل ٤: بطاقات تنقلب -->
+    <article class="chapter chapter--flip reveal" id="ch4">
+      <header class="chapter__head"><span class="chapter__no">٤</span><svg class="ico"><use href="#i-star"/></svg><h3>أسرار جمال اللغة العربية</h3></header>
+      <p class="chapter__intro">اضغط على كل بطاقة لتنقلب وتكشف لك سرًّا من أسرار الجمال:</p>
+      <div class="flips">
+        <button class="flip" type="button" aria-pressed="false">
+          <span class="flip__in">
+            <span class="flip__front"><svg class="ico"><use href="#i-feather"/></svg><b>الاشتقاق</b><small>كلمة واحدة، عائلة كاملة</small></span>
+            <span class="flip__back"><b>من الجذر «ك ت ب»</b>كَتَبَ · كاتب · مكتوب · كتاب · مكتبة · مكتب · كتابة. جذر واحد يلد معاني كثيرة مترابطة، فنفهم الكلمة الجديدة إذا عرفنا جذرها.</span>
+          </span>
+        </button>
+        <button class="flip" type="button" aria-pressed="false">
+          <span class="flip__in">
+            <span class="flip__front"><svg class="ico"><use href="#i-scroll"/></svg><b>ثراء المفردات</b><small>للمعنى الواحد أسماء كثيرة</small></span>
+            <span class="flip__back"><b>الأسد والسيف والحب</b>للأسد أسماء كثيرة مثل: ليث وضرغام وهزبر. وذكر علماء اللغة للحب مراتب وأسماء تتدرج من الهوى إلى الصبابة والشغف والهيام.</span>
+          </span>
+        </button>
+        <button class="flip" type="button" aria-pressed="false">
+          <span class="flip__in">
+            <span class="flip__front"><svg class="ico"><use href="#i-pen"/></svg><b>الحركات والإعراب</b><small>حركة صغيرة تغيّر المعنى</small></span>
+            <span class="flip__back"><b>من أكرم من؟</b>«أكرمَ سعيدٌ خالدًا» غير «أكرمَ سعيدًا خالدٌ». تبدّلت الضمة والفتحة فتبدّل من فعل الكرم! وكذلك: «ما أجملُ السماءِ؟» سؤال، و«ما أجملَ السماءَ!» تعجّب.</span>
+          </span>
+        </button>
+        <button class="flip" type="button" aria-pressed="false">
+          <span class="flip__in">
+            <span class="flip__front"><svg class="ico"><use href="#i-quote"/></svg><b>الإيجاز</b><small>معنى كبير في كلمات قليلة</small></span>
+            <span class="flip__back"><b>«مَن جدَّ وجَد»</b>ثلاث كلمات تحمل درسًا كاملًا. والعربية تتقن الحذف والاختصار دون أن يضيع المعنى، ولهذا نحفظ الأمثال والحكم بسهولة.</span>
+          </span>
+        </button>
+        <button class="flip" type="button" aria-pressed="false">
+          <span class="flip__in">
+            <span class="flip__front"><svg class="ico"><use href="#i-heart"/></svg><b>الموسيقى اللفظية</b><small>جَرْس يطرب الأذن</small></span>
+            <span class="flip__back"><b>السجع والطباق والجناس</b>«من زرع حصد، ومن جدّ وجد» سجع يتناغم. وفي القرآن: «وتحسبهم أيقاظًا وهم رقود» طباق بين اليقظة والرقاد. هكذا يصير الكلام لحنًا.</span>
+          </span>
+        </button>
+        <button class="flip" type="button" aria-pressed="false">
+          <span class="flip__in">
+            <span class="flip__front"><svg class="ico"><use href="#i-bulb"/></svg><b>الصورة البيانية</b><small>تشبيه واستعارة</small></span>
+            <span class="flip__back"><b>الكلمة ترسم</b>«العلمُ نورٌ» تشبيه يجعل العلم ضوءًا في الظلام. و«ابتسمَ الصباحُ» استعارة تجعل الصباح إنسانًا يبتسم. هكذا تحوّل العربية الأفكار إلى صور.</span>
+          </span>
+        </button>
+      </div>
+    </article>
+
+    <!-- فصل ٥: شبكة الحروف التفاعلية -->
+    <article class="chapter chapter--letters reveal" id="ch5">
+      <header class="chapter__head"><span class="chapter__no">٥</span><svg class="ico"><use href="#i-pen"/></svg><h3>رحلة الحروف الثمانية والعشرين</h3></header>
+      <p class="chapter__intro">من الألف إلى الياء، لكل حرف شكلٌ وصوتٌ وحكاية. اضغط على أي حرف لتتعرف عليه:</p>
+      <div class="letters">
+        <div class="letters__grid" id="lettersGrid" role="list"></div>
+        <div class="letters__panel" id="letterPanel" aria-live="polite"></div>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>١٤ + ١٤</b><span>أربعة عشر حرفًا شمسيًا وأربعة عشر قمريًا. الشمسية تُدغم لامُ «ال» فيها مثل الشمس، والقمرية تُنطق مثل القمر.</span></div>
+        <div class="fact"><b>٦ حروف</b><span>لا تتصل بما بعدها: ا د ذ ر ز و.</span></div>
+        <div class="fact"><b>أبجد هوز</b><span>الترتيب الأبجدي القديم: أبجد، هوز، حطي، كلمن، سعفص، قرشت، ثخذ، ضظغ.</span></div>
+      </div>
+    </article>
+
+    <!-- فصل ٦: فنون الخط -->
+    <article class="chapter chapter--calli reveal" id="ch6">
+      <header class="chapter__head"><span class="chapter__no">٦</span><svg class="ico"><use href="#i-feather"/></svg><h3>فنون الخط العربي</h3></header>
+      <p class="chapter__intro">الخط العربي فن يجمع بين الهندسة والجمال والروح. اكتب كلمتك وشاهدها بأربعة أنواع من الخطوط:</p>
+      <div class="calli-try">
+        <label for="calliInput">اكتب اسمك أو كلمة تحبها</label>
+        <input id="calliInput" type="text" maxlength="24" value="هادي" autocomplete="off">
+      </div>
+      <div class="calli-grid">
+        <figure class="calli calli--kufi"><div class="calli__art" data-calli>هادي</div><figcaption><b>الكوفي</b><span>أقدم الخطوط وأكثرها هندسة؛ زواياه قوية، ويظهر في النقوش وعلى العمائر.</span></figcaption></figure>
+        <figure class="calli calli--naskh"><div class="calli__art" data-calli>هادي</div><figcaption><b>النسخ</b><span>واضح ومتناسق وسهل القراءة؛ كُتبت به المصاحف والكتب عبر القرون.</span></figcaption></figure>
+        <figure class="calli calli--ruqaa"><div class="calli__art" data-calli>هادي</div><figcaption><b>الرقعة</b><span>خط بسيط وسريع، وهو خط الكتابة اليدوية اليومية في كثير من البلدان.</span></figcaption></figure>
+        <figure class="calli calli--nastaliq"><div class="calli__art" data-calli>هادي</div><figcaption><b>النستعليق (الفارسي)</b><span>منسابٌ مائلٌ رشيق، نشأ في بلاد فارس وانتشر في الشعر والمخطوطات.</span></figcaption></figure>
+      </div>
+      <div class="two">
+        <div class="box"><h4>ومن الخطوط أيضًا</h4><p><b>الثلث:</b> من أجمل الخطوط وأصعبها، تُزيَّن به عناوين المساجد والمحاريب. <b>الديواني:</b> خط متشابك رشيق ارتبط بدواوين الدولة العثمانية. <b>الإجازة:</b> كان يُكتب به ما يمنحه الأستاذ لطالبه.</p></div>
+        <div class="box"><h4>أعلام الخط</h4><p><b>ابن مقلة</b> (وزير وخطاط) أرسى قواعد «الخط المنسوب» وجعل لكل حرف نسبته الهندسية. <b>ابن البوّاب</b> هذّب الخطوط وجمّلها. <b>ياقوت المستعصمي</b> اشتهر بدقة قلمه. وفي العصر الحديث برز <b>هاشم محمد البغدادي</b>.</p></div>
+      </div>
+      <aside class="callout"><svg class="ico"><use href="#i-pen"/></svg><div><b>هل تعلم؟</b> القلم الذي يُكتب به الخط العربي يُسمّى «قلم القصب» ويُقَصّ طرفه مائلًا، ومنه يخرج الغلظ والدقة في الحرف. وتُعدّ «الدواة» وعاء الحبر وأداة الكاتب الأولى.</div></aside>
+    </article>
+
+    <!-- فصل ٧: العلوم -->
+    <article class="chapter chapter--science reveal" id="ch7">
+      <header class="chapter__head"><span class="chapter__no">٧</span><svg class="ico"><use href="#i-flask"/></svg><h3>العربية والعلوم والحضارة</h3></header>
+      <p class="chapter__intro">لقرون طويلة كانت العربية لغة العلم في العالم. كتب بها علماء من أمم متعددة، وترجمت عنها أوروبا في عصر النهضة.</p>
+      <div class="science">
+        <div class="sci"><i>ج</i><h4>الخوارزمي</h4><p>وضع كتاب «الجبر والمقابلة»؛ ومن اسمه أُخذت كلمة Algorithm، ومن «الجبر» كلمة Algebra.</p></div>
+        <div class="sci"><i>ب</i><h4>ابن الهيثم</h4><p>ألّف «المناظر» في البصريات، واعتمد على التجربة في بحثه فأسهم في ولادة المنهج العلمي.</p></div>
+        <div class="sci"><i>ط</i><h4>ابن سينا</h4><p>صاحب «القانون في الطب» الذي بقي يُدرَّس في جامعات أوروبا قرونًا.</p></div>
+        <div class="sci"><i>ز</i><h4>الزهراوي</h4><p>طبيب أندلسي، اشتهر بكتابه «التصريف لمن عجز عن التأليف» الذي صوّر فيه أدوات الجراحة.</p></div>
+        <div class="sci"><i>ف</i><h4>فاطمة الفهرية</h4><p>أسست جامعة القرويين في فاس سنة ٨٥٩م، وهي من أقدم الجامعات التي ما زالت قائمة.</p></div>
+        <div class="sci"><i>ن</i><h4>بيت الحكمة</h4><p>مركز علمي في بغداد جمع العلماء والكتب والمترجمين، فنُقلت إليه علوم الأمم وطُوّرت.</p></div>
+      </div>
+      <h4 class="sub-title">كلمات عربية سافرت إلى العالم</h4>
+      <ul class="loan">
+        <li><b>جَبر</b> ← Algebra</li>
+        <li><b>سُكَّر</b> ← Sugar</li>
+        <li><b>قهوة</b> ← Coffee</li>
+        <li><b>قُطن</b> ← Cotton</li>
+        <li><b>صِفر</b> ← Zero / Cipher</li>
+        <li><b>مَخزن</b> ← Magazine</li>
+        <li><b>زَرافة</b> ← Giraffe</li>
+        <li><b>سَفَر</b> ← Safari</li>
+      </ul>
+    </article>
+
+    <!-- فصل ٨: علماء وأدباء -->
+    <article class="chapter chapter--scholars reveal" id="ch8">
+      <header class="chapter__head"><span class="chapter__no">٨</span><svg class="ico"><use href="#i-award"/></svg><h3>علماء وأدباء تركوا أثرًا في التاريخ</h3></header>
+      <div class="scholars">
+        <div class="person"><span class="person__ini">خ</span><h4>الخليل بن أحمد الفراهيدي</h4><em>ت نحو ١٧٠هـ</em><p>صاحب أول معجم عربي «العين»، ومؤسس علم العَروض (أوزان الشعر).</p></div>
+        <div class="person"><span class="person__ini">س</span><h4>سيبويه</h4><em>ت نحو ١٨٠هـ</em><p>إمام النحو، وكتابه «الكتاب» أصل كتب النحو العربي.</p></div>
+        <div class="person"><span class="person__ini">ج</span><h4>الجاحظ</h4><em>ت ٢٥٥هـ</em><p>أديب عباسي ذكي الملاحظة، ألّف «الحيوان» و«البيان والتبيين» و«البخلاء».</p></div>
+        <div class="person"><span class="person__ini">م</span><h4>المتنبي</h4><em>٣٠٣–٣٥٤هـ</em><p>شاعر العربية الأشهر، تتردد أبياته على الألسنة بعد أكثر من ألف عام.</p></div>
+        <div class="person"><span class="person__ini">ب</span><h4>ابن خلدون</h4><em>٧٣٢–٨٠٨هـ</em><p>مؤسس علم الاجتماع، وصاحب «المقدمة» التي تُدرَس إلى اليوم.</p></div>
+        <div class="person"><span class="person__ini">ش</span><h4>أحمد شوقي</h4><em>١٨٦٨–١٩٣٢م</em><p>«أمير الشعراء»، جدّد الشعر العربي وكتب المسرح الشعري.</p></div>
+        <div class="person"><span class="person__ini">ط</span><h4>طه حسين</h4><em>١٨٨٩–١٩٧٣م</em><p>«عميد الأدب العربي»، فقد بصره صغيرًا فأبصر بعلمه، وكتب «الأيام».</p></div>
+        <div class="person"><span class="person__ini">ن</span><h4>نجيب محفوظ</h4><em>١٩١١–٢٠٠٦م</em><p>أول عربي ينال جائزة نوبل في الأدب (١٩٨٨)، صاحب «الثلاثية».</p></div>
+        <div class="person"><span class="person__ini">ن</span><h4>نازك الملائكة</h4><em>١٩٢٣–٢٠٠٧م</em><p>شاعرة عراقية، من رواد الشعر الحر في العربية.</p></div>
+      </div>
+    </article>
+
+    <!-- فصل ٩: كلمات يصعب ترجمتها -->
+    <article class="chapter chapter--untrans reveal" id="ch9">
+      <header class="chapter__head"><span class="chapter__no">٩</span><svg class="ico"><use href="#i-globe"/></svg><h3>كلمات عربية يصعب ترجمتها بكلمة واحدة</h3></header>
+      <p class="chapter__intro">بعض الكلمات تحمل مشاعر ومعاني كاملة، فإذا نُقلت إلى لغة أخرى احتاجت إلى جملة كاملة. اكتشف هذه الكلمات:</p>
+      <div class="untrans" id="untrans"></div>
+    </article>
+
+    <!-- فصل ١٠: العصر الرقمي -->
+    <article class="chapter chapter--digital reveal" id="ch10">
+      <header class="chapter__head"><span class="chapter__no">١٠</span><svg class="ico"><use href="#i-monitor"/></svg><h3>كيف نحافظ على لغتنا في العصر الرقمي؟</h3></header>
+      <p class="chapter__intro">نكتب اليوم على الشاشات أكثر مما نكتب على الورق. فكيف نبقي العربية حاضرة وجميلة في هواتفنا وحواسيبنا؟ اختر الالتزامات التي ستطبقها:</p>
+      <div class="pledge">
+        <ul class="pledge__list" id="pledgeList"></ul>
+        <div class="pledge__meter" aria-live="polite">
+          <div class="meter"><svg viewBox="0 0 120 120"><circle class="meter__bg" cx="60" cy="60" r="52"/><circle class="meter__fg" id="meterFg" cx="60" cy="60" r="52"/></svg><b id="meterNum">٠</b></div>
+          <p id="meterMsg">ابدأ بأول التزام!</p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ ٤) تحدّى لغتك ============ -->
+<section class="games" id="games">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-head__icon"><svg class="ico"><use href="#i-trophy"/></svg></span>
+      <h2>تحدّى لغتك</h2>
+      <p>ستة تحديات بثلاثة مستويات. اجمع النقاط، وراجع الإجابات الصحيحة، وأعد اللعب لتتحسّن.</p>
+      <div class="score-total" id="scoreTotal" hidden><svg class="ico"><use href="#i-star"/></svg> مجموع نقاطك في هذه الزيارة: <b id="scoreTotalNum">0</b></div>
+    </header>
+    <div class="game-cards" id="gameCards"></div>
+  </div>
+</section>
+
+<!-- ============ ٥) بصمة حرف ============ -->
+<section class="wall" id="wall">
+  <div class="wrap">
+    <header class="wall__head">
+      <span class="wall__seal" aria-hidden="true"><svg class="ico"><use href="#i-feather"/></svg></span>
+      <h2>بصمة حرف.. <span>اترك أثرًا في لغتنا</span></h2>
+      <p>كل شخص يحمل في قلبه كلمة عربية يحبها، أو ذكرى مرتبطة بلغته، أو رسالة يريد أن يتركها للأجيال القادمة. اكتب رسالتك ودع كلماتك تبقى هنا.</p>
+      <button class="btn btn--gold btn--lg" id="openWrite" type="button"><svg class="ico"><use href="#i-plus"/></svg> اترك بصمتك</button>
+    </header>
+
+    <div class="wall__tools">
+      <div class="search">
+        <svg class="ico"><use href="#i-search"/></svg>
+        <input id="wallSearch" type="search" placeholder="ابحث في الرسائل بالاسم أو العنوان أو النص…" aria-label="بحث في الرسائل" autocomplete="off">
+      </div>
+      <div class="chips" id="wallChips" role="tablist" aria-label="تصفية حسب التصنيف"></div>
+    </div>
+    <p class="wall__status" id="wallStatus" role="status"></p>
+    <div class="board" id="board"></div>
+    <div class="wall__more"><button class="btn btn--ghost" id="wallMore" type="button" hidden>عرض المزيد من البصمات</button></div>
+  </div>
+</section>
+
+<!-- ============ ٦) من ذاكرة العربية ============ -->
+<section class="quotes" id="quotes">
+  <div class="wrap">
+    <header class="sec-head sec-head--light">
+      <span class="sec-head__icon"><svg class="ico"><use href="#i-quote"/></svg></span>
+      <h2>من ذاكرة العربية</h2>
+      <p>اقتباسات خالدة عن اللغة والعلم والقراءة، مع أصحابها ومصادرها.</p>
+    </header>
+    <div class="chips chips--center" id="quoteChips"></div>
+    <div class="quote-gallery" id="quoteGallery"></div>
+  </div>
+</section>
+
+<!-- ============ ٧) كلمة تستحق الاكتشاف ============ -->
+<section class="wordcorner" id="word">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-head__icon"><svg class="ico"><use href="#i-bulb"/></svg></span>
+      <h2>كلمة تستحق الاكتشاف</h2>
+      <p>في كل مرة كلمة جديدة. تعرّف على معناها ومرادفها وضدها وكيف تستعملها.</p>
+    </header>
+    <div class="wordcard" id="wordCard" aria-live="polite"></div>
+    <div class="word__actions"><button class="btn btn--gold" id="wordNext" type="button"><svg class="ico"><use href="#i-shuffle"/></svg> كلمة أخرى</button></div>
+  </div>
+</section>
+
+<!-- ============ ٨) شارك في صناعة المحتوى ============ -->
+<section class="contribute" id="contribute">
+  <div class="wrap">
+    <header class="sec-head sec-head--light">
+      <span class="sec-head__icon"><svg class="ico"><use href="#i-users"/></svg></span>
+      <h2>شارك في صناعة المحتوى</h2>
+      <p>اقترح كلمة عربية جميلة، أو سؤالًا لغويًا، أو فكرة لموضوع جديد. تُراجَع المشاركات قبل نشرها.</p>
+    </header>
+    <div class="contrib">
+      <form class="sform" id="suggestForm" novalidate>
+        <div class="seg" role="radiogroup" aria-label="نوع الاقتراح">
+          <label><input type="radio" name="type" value="word" checked><span><svg class="ico"><use href="#i-bulb"/></svg> كلمة جميلة</span></label>
+          <label><input type="radio" name="type" value="question"><span><svg class="ico"><use href="#i-search"/></svg> سؤال لغوي</span></label>
+          <label><input type="radio" name="type" value="idea"><span><svg class="ico"><use href="#i-star"/></svg> فكرة لموضوع</span></label>
+        </div>
+        <label class="field"><span>اسمك (اختياري)</span><input name="name" type="text" maxlength="40" autocomplete="off"></label>
+        <label class="field"><span>اقتراحك</span><textarea name="content" rows="4" maxlength="500" required placeholder="مثال: أقترح كلمة «الأَناة» لأنها جميلة المعنى…"></textarea></label>
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="form-msg" id="suggestMsg" role="status"></p>
+        <button class="btn btn--gold" type="submit"><svg class="ico"><use href="#i-send"/></svg> أرسل اقتراحك</button>
+      </form>
+      <div class="approved">
+        <h3>من اقتراحاتكم التي نُشرت</h3>
+        <ul id="approvedList"><li class="muted">لا توجد اقتراحات منشورة بعد. كن أول من يشارك!</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ التذييل ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__mark" aria-hidden="true">أ</div>
+    <p class="footer__quote">«العربية ليست ماضيًا نفتخر به فحسب، بل مستقبل نكتبه بأحرفنا»</p>
+    <div class="footer__by">
+      <p>إعداد الطالب:</p>
+      <b>هادي علي هادي علي</b>
+      <p>الصف الثاني المتوسط – الشعبة الثالثة</p>
+    </div>
+    <p class="footer__slogan">أَثَر · كل حرف حكاية، وكل كلمة أثر</p>
+  </div>
+</footer>
+
+<!-- ============ نافذة كتابة رسالة ============ -->
+<dialog class="modal" id="writeModal" aria-labelledby="writeTitle">
+  <form class="write" id="writeForm" method="dialog" novalidate>
+    <button class="modal__close" type="button" data-close aria-label="إغلاق"><svg class="ico"><use href="#i-x"/></svg></button>
+    <div class="write__grid">
+      <div class="write__fields">
+        <h3 id="writeTitle"><svg class="ico"><use href="#i-feather"/></svg> اترك بصمتك</h3>
+        <label class="field"><span>اسمك</span><input name="name" type="text" maxlength="40" required autocomplete="off" placeholder="مثال: سلمى"></label>
+        <label class="field"><span>عنوان الرسالة</span><input name="title" type="text" maxlength="80" required autocomplete="off" placeholder="مثال: كلمة أحبها"></label>
+        <label class="field"><span>نص الرسالة <em class="counter" id="bodyCount">٠ / ٦٠٠</em></span><textarea name="body" rows="5" maxlength="600" required placeholder="اكتب ما في قلبك عن العربية…"></textarea></label>
+        <fieldset class="field"><legend>لون البطاقة</legend><div class="swatches" id="swatches"></div></fieldset>
+        <fieldset class="field"><legend>نوع الرسالة</legend><div class="cat-pick" id="catPick"></div></fieldset>
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="form-msg" id="writeMsg" role="alert"></p>
+        <button class="btn btn--gold btn--lg" type="submit" id="writeSubmit"><svg class="ico"><use href="#i-feather"/></svg> اترك بصمتك</button>
+      </div>
+      <div class="write__preview">
+        <span class="write__label">معاينة بطاقتك</span>
+        <div id="previewHost"></div>
+        <p class="hint">لا تُسمح الروابط في الرسائل. كن لطيفًا، وستظهر رسالتك لجميع الزوار.</p>
+      </div>
+    </div>
+    <div class="write__done" id="writeDone" hidden>
+      <div class="done__burst" aria-hidden="true"></div>
+      <h3>شكرًا لك! تركتَ أثرًا جميلًا</h3>
+      <p id="doneMsg">ظهرت بصمتك على الجدار.</p>
+      <button class="btn btn--gold" type="button" data-close>العودة إلى الجدار</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- ============ نافذة اللعبة ============ -->
+<dialog class="modal modal--game" id="gameModal" aria-labelledby="gameTitle">
+  <div class="game" id="gameRoot">
+    <button class="modal__close" type="button" data-close aria-label="إغلاق"><svg class="ico"><use href="#i-x"/></svg></button>
+    <div id="gameBody"></div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="/js/data.js"></script>
+<script src="/js/app.js"></script>
+<script src="/js/games.js"></script>
+<script src="/js/wall.js"></script>
+</body>
+</html>
